@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<problem name="KL ITC Mini">
+  <rooms>
+    <room id="C-201" capacity="60" />
+    <room id="Lab-1" capacity="36" />
+  </rooms>
+  <courses>
+    <course id="CS301" name="Design and Analysis of Algorithms" />
+    <course id="MA204" name="Discrete Mathematics" />
+  </courses>
+  <classes>
+    <class id="CS301-A" course="CS301" enrollment="35" faculty="F1" rooms="C-201 Lab-1" times="MON-09 TUE-11" />
+    <class id="MA204-A" course="MA204" enrollment="30" faculty="F2" rooms="C-201" times="MON-10 WED-09" />
+  </classes>
+</problem>

@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<problem name="KL University Expanded Timetabling Dataset" academicYear="2026-2027" semester="Odd">
+  <rooms>
+    <room id="C-201" name="C Block Room 201" capacity="60" features="projector smart-board" />
+    <room id="C-202" name="C Block Room 202" capacity="50" features="projector" />
+    <room id="C-203" name="C Block Room 203" capacity="45" features="projector" />
+    <room id="LAB-1" name="Computer Laboratory 1" capacity="40" features="computers projector" />
+    <room id="SEMINAR-4" name="Seminar Hall 4" capacity="35" features="smart-board video-conference" />
+  </rooms>
+
+  <timeslots>
+    <timeslot id="MON-09" day="Monday" start="09:00" end="10:00" />
+    <timeslot id="MON-10" day="Monday" start="10:00" end="11:00" />
+    <timeslot id="MON-14" day="Monday" start="14:00" end="15:00" />
+    <timeslot id="TUE-09" day="Tuesday" start="09:00" end="10:00" />
+    <timeslot id="TUE-11" day="Tuesday" start="11:00" end="12:00" />
+    <timeslot id="TUE-15" day="Tuesday" start="15:00" end="16:00" />
+    <timeslot id="WED-09" day="Wednesday" start="09:00" end="10:00" />
+    <timeslot id="WED-10" day="Wednesday" start="10:00" end="11:00" />
+    <timeslot id="WED-14" day="Wednesday" start="14:00" end="15:00" />
+    <timeslot id="THU-09" day="Thursday" start="09:00" end="10:00" />
+    <timeslot id="THU-11" day="Thursday" start="11:00" end="12:00" />
+    <timeslot id="THU-15" day="Thursday" start="15:00" end="16:00" />
+    <timeslot id="FRI-09" day="Friday" start="09:00" end="10:00" />
+    <timeslot id="FRI-10" day="Friday" start="10:00" end="11:00" />
+    <timeslot id="FRI-14" day="Friday" start="14:00" end="15:00" />
+  </timeslots>
+
+  <courses>
+    <course id="CS301" name="Design and Analysis of Algorithms" department="CSE" credits="4" />
+    <course id="CS302" name="Artificial Intelligence" department="CSE" credits="4" />
+    <course id="CS303" name="Database Management Systems" department="CSE" credits="4" />
+    <course id="CS304" name="Machine Learning" department="CSE" credits="4" />
+    <course id="CS305" name="Web Technologies" department="CSE" credits="3" />
+    <course id="MA204" name="Discrete Mathematics" department="Mathematics" credits="4" />
+    <course id="EC210" name="Digital Logic Design" department="ECE" credits="3" />
+    <course id="HS201" name="Professional Communication" department="Humanities" credits="2" />
+  </courses>
+
+  <faculty>
+    <member id="F001" name="Dr. Anitha Rao" department="CSE" email="anitha.rao@kluniversity.in" designation="Professor" />
+    <member id="F002" name="Dr. Kiran Kumar" department="CSE" email="kiran.kumar@kluniversity.in" designation="Associate Professor" />
+    <member id="F003" name="Dr. Meera Devi" department="CSE" email="meera.devi@kluniversity.in" designation="Associate Professor" />
+    <member id="F004" name="Dr. Ravi Teja" department="Mathematics" email="ravi.teja@kluniversity.in" designation="Professor" />
+    <member id="F005" name="Dr. S. Lakshmi" department="ECE" email="lakshmi.s@kluniversity.in" designation="Assistant Professor" />
+    <member id="F006" name="Dr. Pavan Kumar" department="Humanities" email="pavan.kumar@kluniversity.in" designation="Assistant Professor" />
+  </faculty>
+
+  <facultyAvailability>
+    <availability faculty="F001" times="MON-09 MON-10 TUE-09 TUE-11 WED-09 WED-10 THU-09 THU-11 FRI-09 FRI-10" />
+    <availability faculty="F002" times="MON-09 MON-14 TUE-09 TUE-15 WED-09 WED-14 THU-09 THU-15 FRI-09 FRI-14" />
+    <availability faculty="F003" times="MON-10 MON-14 TUE-11 TUE-15 WED-10 WED-14 THU-11 THU-15 FRI-10 FRI-14" />
+    <availability faculty="F004" times="MON-09 MON-10 TUE-09 TUE-11 WED-09 WED-10 THU-09 THU-11 FRI-09 FRI-10" />
+    <availability faculty="F005" times="MON-14 TUE-09 TUE-15 WED-09 WED-14 THU-09 THU-15 FRI-09 FRI-14" />
+    <availability faculty="F006" times="MON-10 MON-14 TUE-11 TUE-15 WED-10 WED-14 THU-11 THU-15 FRI-10 FRI-14" />
+  </facultyAvailability>
+
+  <students>
+    <student id="2300030001" name="Aarav Reddy" cohort="CSE-4" semester="7" email="2300030001@kluniversity.in" />
+    <student id="2300030002" name="Akhil Varma" cohort="CSE-4" semester="7" email="2300030002@kluniversity.in" />
+    <student id="2300030003" name="Ananya Sharma" cohort="CSE-4" semester="7" email="2300030003@kluniversity.in" />
+    <student id="2300030004" name="Bhavya Sri" cohort="CSE-4" semester="7" email="2300030004@kluniversity.in" />
+    <student id="2300030005" name="Charan Teja" cohort="CSE-4" semester="7" email="2300030005@kluniversity.in" />
+    <student id="2300030006" name="Deepak Kumar" cohort="CSE-4" semester="7" email="2300030006@kluniversity.in" />
+    <student id="2300030007" name="Divya Nandini" cohort="CSE-4" semester="7" email="2300030007@kluniversity.in" />
+    <student id="2300030008" name="Harsha Vardhan" cohort="CSE-4" semester="7" email="2300030008@kluniversity.in" />
+    <student id="2300030009" name="Jahnavi Priya" cohort="CSE-4" semester="7" email="2300030009@kluniversity.in" />
+    <student id="2300030010" name="Karthik Sai" cohort="CSE-4" semester="7" email="2300030010@kluniversity.in" />
+    <student id="2300030011" name="Kavya Reddy" cohort="CSE-4" semester="7" email="2300030011@kluniversity.in" />
+    <student id="2300030012" name="Lokesh Babu" cohort="CSE-4" semester="7" email="2300030012@kluniversity.in" />
+    <student id="2300030013" name="Manasa Devi" cohort="CSE-4" semester="7" email="2300030013@kluniversity.in" />
+    <student id="2300030014" name="Nikhil Raj" cohort="CSE-4" semester="7" email="2300030014@kluniversity.in" />
+    <student id="2300030015" name="Pavani Kumari" cohort="CSE-4" semester="7" email="2300030015@kluniversity.in" />
+    <student id="2300030016" name="Pranav Kumar" cohort="CSE-4" semester="7" email="2300030016@kluniversity.in" />
+    <student id="2300030017" name="Rahul Krishna" cohort="CSE-4" semester="7" email="2300030017@kluniversity.in" />
+    <student id="2300030018" name="Sai Vignesh" cohort="CSE-4" semester="7" email="2300030018@kluniversity.in" />
+    <student id="2300030019" name="Sravani Reddy" cohort="CSE-4" semester="7" email="2300030019@kluniversity.in" />
+    <student id="2300030020" name="Vamsi Krishna" cohort="CSE-4" semester="7" email="2300030020@kluniversity.in" />
+    <student id="2300030021" name="Abhinav Rao" cohort="CSE-3" semester="5" email="2300030021@kluniversity.in" />
+    <student id="2300030022" name="Chaitanya Sri" cohort="CSE-3" semester="5" email="2300030022@kluniversity.in" />
+    <student id="2300030023" name="Dhanush Kumar" cohort="CSE-3" semester="5" email="2300030023@kluniversity.in" />
+    <student id="2300030024" name="Gayathri Devi" cohort="CSE-3" semester="5" email="2300030024@kluniversity.in" />
+    <student id="2300030025" name="Hemanth Sai" cohort="CSE-3" semester="5" email="2300030025@kluniversity.in" />
+    <student id="2300030026" name="Keerthana Rao" cohort="CSE-3" semester="5" email="2300030026@kluniversity.in" />
+    <student id="2300030027" name="Madhav Reddy" cohort="CSE-3" semester="5" email="2300030027@kluniversity.in" />
+    <student id="2300030028" name="Naveen Kumar" cohort="CSE-3" semester="5" email="2300030028@kluniversity.in" />
+    <student id="2300030029" name="Sanjana Priya" cohort="CSE-3" semester="5" email="2300030029@kluniversity.in" />
+    <student id="2300030030" name="Varun Teja" cohort="CSE-3" semester="5" email="2300030030@kluniversity.in" />
+  </students>
+
+  <users>
+    <user id="ADMIN001" name="Schedule Administrator" role="Admin" email="timetable.admin@kluniversity.in" />
+    <user id="REV001" name="Dr. N. Prasad" role="Reviewer" email="timetable.reviewer@kluniversity.in" />
+  </users>
+
+  <classes>
+    <class id="CS301-A" course="CS301" section="A" enrollment="15" faculty="F001" rooms="C-201 C-202 C-203" times="MON-09 TUE-11 WED-09" />
+    <class id="CS301-B" course="CS301" section="B" enrollment="15" faculty="F001" rooms="C-201 C-202 C-203" times="MON-10 THU-09 FRI-10" />
+    <class id="CS302-A" course="CS302" section="A" enrollment="15" faculty="F002" rooms="C-201 C-202 LAB-1" times="MON-14 TUE-09 WED-14" />
+    <class id="CS302-B" course="CS302" section="B" enrollment="15" faculty="F002" rooms="C-201 C-202 LAB-1" times="TUE-15 THU-15 FRI-14" />
+    <class id="CS303-A" course="CS303" section="A" enrollment="15" faculty="F003" rooms="LAB-1 C-201" times="MON-10 TUE-11 WED-10" />
+    <class id="CS303-B" course="CS303" section="B" enrollment="15" faculty="F003" rooms="LAB-1 C-202" times="TUE-15 THU-11 FRI-10" />
+    <class id="CS304-A" course="CS304" section="A" enrollment="15" faculty="F002" rooms="LAB-1 C-202" times="MON-09 WED-09 THU-09" />
+    <class id="CS304-B" course="CS304" section="B" enrollment="15" faculty="F002" rooms="LAB-1 C-202" times="MON-14 WED-14 FRI-09" />
+    <class id="CS305-A" course="CS305" section="A" enrollment="15" faculty="F003" rooms="LAB-1 C-203" times="MON-14 WED-10 THU-11" />
+    <class id="CS305-B" course="CS305" section="B" enrollment="15" faculty="F003" rooms="LAB-1 C-203" times="TUE-11 THU-15 FRI-14" />
+    <class id="MA204-A" course="MA204" section="A" enrollment="15" faculty="F004" rooms="C-201 C-202 C-203" times="MON-09 TUE-09 WED-10" />
+    <class id="MA204-B" course="MA204" section="B" enrollment="15" faculty="F004" rooms="C-201 C-202 C-203" times="MON-10 THU-11 FRI-09" />
+    <class id="EC210-A" course="EC210" section="A" enrollment="15" faculty="F005" rooms="C-201 C-202" times="MON-14 TUE-09 WED-14" />
+    <class id="EC210-B" course="EC210" section="B" enrollment="15" faculty="F005" rooms="C-201 C-202" times="TUE-15 THU-09 FRI-14" />
+    <class id="HS201-A" course="HS201" section="A" enrollment="20" faculty="F006" rooms="SEMINAR-4 C-203" times="MON-10 TUE-11 WED-10" />
+    <class id="HS201-B" course="HS201" section="B" enrollment="20" faculty="F006" rooms="SEMINAR-4 C-203" times="MON-14 THU-15 FRI-10" />
+  </classes>
+
+  <requests>
+    <request student="2300030001" course="CS301" priority="1" /><request student="2300030001" course="CS302" priority="2" /><request student="2300030001" course="MA204" priority="3" /><request student="2300030001" course="HS201" priority="4" />
+    <request student="2300030002" course="CS301" priority="1" /><request student="2300030002" course="CS302" priority="2" /><request student="2300030002" course="MA204" priority="3" /><request student="2300030002" course="HS201" priority="4" />
+    <request student="2300030003" course="CS301" priority="1" /><request student="2300030003" course="CS302" priority="2" /><request student="2300030003" course="MA204" priority="3" /><request student="2300030003" course="HS201" priority="4" />
+    <request student="2300030004" course="CS301" priority="1" /><request student="2300030004" course="CS302" priority="2" /><request student="2300030004" course="MA204" priority="3" /><request student="2300030004" course="HS201" priority="4" />
+    <request student="2300030005" course="CS301" priority="1" /><request student="2300030005" course="CS302" priority="2" /><request student="2300030005" course="MA204" priority="3" /><request student="2300030005" course="HS201" priority="4" />
+    <request student="2300030006" course="CS301" priority="1" /><request student="2300030006" course="CS303" priority="2" /><request student="2300030006" course="EC210" priority="3" /><request student="2300030006" course="HS201" priority="4" />
+    <request student="2300030007" course="CS301" priority="1" /><request student="2300030007" course="CS303" priority="2" /><request student="2300030007" course="EC210" priority="3" /><request student="2300030007" course="HS201" priority="4" />
+    <request student="2300030008" course="CS301" priority="1" /><request student="2300030008" course="CS303" priority="2" /><request student="2300030008" course="EC210" priority="3" /><request student="2300030008" course="HS201" priority="4" />
+    <request student="2300030009" course="CS301" priority="1" /><request student="2300030009" course="CS303" priority="2" /><request student="2300030009" course="EC210" priority="3" /><request student="2300030009" course="HS201" priority="4" />
+    <request student="2300030010" course="CS301" priority="1" /><request student="2300030010" course="CS303" priority="2" /><request student="2300030010" course="EC210" priority="3" /><request student="2300030010" course="HS201" priority="4" />
+    <request student="2300030011" course="CS302" priority="1" /><request student="2300030011" course="CS304" priority="2" /><request student="2300030011" course="MA204" priority="3" /><request student="2300030011" course="EC210" priority="4" />
+    <request student="2300030012" course="CS302" priority="1" /><request student="2300030012" course="CS304" priority="2" /><request student="2300030012" course="MA204" priority="3" /><request student="2300030012" course="EC210" priority="4" />
+    <request student="2300030013" course="CS302" priority="1" /><request student="2300030013" course="CS304" priority="2" /><request student="2300030013" course="MA204" priority="3" /><request student="2300030013" course="EC210" priority="4" />
+    <request student="2300030014" course="CS302" priority="1" /><request student="2300030014" course="CS304" priority="2" /><request student="2300030014" course="MA204" priority="3" /><request student="2300030014" course="EC210" priority="4" />
+    <request student="2300030015" course="CS302" priority="1" /><request student="2300030015" course="CS304" priority="2" /><request student="2300030015" course="MA204" priority="3" /><request student="2300030015" course="EC210" priority="4" />
+    <request student="2300030016" course="CS303" priority="1" /><request student="2300030016" course="CS305" priority="2" /><request student="2300030016" course="MA204" priority="3" /><request student="2300030016" course="HS201" priority="4" />
+    <request student="2300030017" course="CS303" priority="1" /><request student="2300030017" course="CS305" priority="2" /><request student="2300030017" course="MA204" priority="3" /><request student="2300030017" course="HS201" priority="4" />
+    <request student="2300030018" course="CS303" priority="1" /><request student="2300030018" course="CS305" priority="2" /><request student="2300030018" course="MA204" priority="3" /><request student="2300030018" course="HS201" priority="4" />
+    <request student="2300030019" course="CS303" priority="1" /><request student="2300030019" course="CS305" priority="2" /><request student="2300030019" course="MA204" priority="3" /><request student="2300030019" course="HS201" priority="4" />
+    <request student="2300030020" course="CS303" priority="1" /><request student="2300030020" course="CS305" priority="2" /><request student="2300030020" course="MA204" priority="3" /><request student="2300030020" course="HS201" priority="4" />
+    <request student="2300030021" course="CS301" priority="1" /><request student="2300030021" course="CS304" priority="2" /><request student="2300030021" course="CS305" priority="3" /><request student="2300030021" course="EC210" priority="4" />
+    <request student="2300030022" course="CS301" priority="1" /><request student="2300030022" course="CS304" priority="2" /><request student="2300030022" course="CS305" priority="3" /><request student="2300030022" course="EC210" priority="4" />
+    <request student="2300030023" course="CS301" priority="1" /><request student="2300030023" course="CS304" priority="2" /><request student="2300030023" course="CS305" priority="3" /><request student="2300030023" course="EC210" priority="4" />
+    <request student="2300030024" course="CS301" priority="1" /><request student="2300030024" course="CS304" priority="2" /><request student="2300030024" course="CS305" priority="3" /><request student="2300030024" course="EC210" priority="4" />
+    <request student="2300030025" course="CS301" priority="1" /><request student="2300030025" course="CS304" priority="2" /><request student="2300030025" course="CS305" priority="3" /><request student="2300030025" course="EC210" priority="4" />
+    <request student="2300030026" course="CS302" priority="1" /><request student="2300030026" course="CS303" priority="2" /><request student="2300030026" course="CS305" priority="3" /><request student="2300030026" course="HS201" priority="4" />
+    <request student="2300030027" course="CS302" priority="1" /><request student="2300030027" course="CS303" priority="2" /><request student="2300030027" course="CS305" priority="3" /><request student="2300030027" course="HS201" priority="4" />
+    <request student="2300030028" course="CS302" priority="1" /><request student="2300030028" course="CS303" priority="2" /><request student="2300030028" course="CS305" priority="3" /><request student="2300030028" course="HS201" priority="4" />
+    <request student="2300030029" course="CS302" priority="1" /><request student="2300030029" course="CS303" priority="2" /><request student="2300030029" course="CS305" priority="3" /><request student="2300030029" course="HS201" priority="4" />
+    <request student="2300030030" course="CS302" priority="1" /><request student="2300030030" course="CS303" priority="2" /><request student="2300030030" course="CS305" priority="3" /><request student="2300030030" course="HS201" priority="4" />
+  </requests>
+</problem>
